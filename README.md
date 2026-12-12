@@ -1,4 +1,13 @@
 # apple-website-watchos
+
+## Watch Product Page Demo
+
+An unofficial Apple Watch-style landing page prototype with sections for a rain visual, the display and the processor.
+
+Use the navigation to move through the sections. This is a design demo, not a source for current Apple Watch specifications.
+
+**Project files:** [index.html](./index.html) · [main.css](./main.css)
+
 You can use HTML, JavaScript, and CSS to complete this project. Plain CSS is recommended because that is what the lessons have covered so far and you should get some practice with plain CSS.
 
 ## Deploying:
@@ -80,5 +89,3 @@ The website is deployed using GitHub Pages, which allows for easy hosting and sh
 ## Conclusion
 
 This portfolio website serves as a showcase of my skills, projects, and experiences in the field of software development. It is designed to provide an engaging and informative experience for visitors, allowing them to learn more about me and my work. The website is easily accessible through GitHub Pages and can be further customized and expanded as my portfolio grows.
-
- 
