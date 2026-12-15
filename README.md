@@ -1,3 +1,9 @@
+## Check the product sections on narrow screens
+
+The Rain, OLED and processor sections are already defined as separate headings in `index.html`. After adjusting their layout in `main.css`, check a narrow viewport for clipped headings and make sure the sections still read in the same order.
+
+**Source to inspect:** [`index.html`](index.html), [`main.css`](main.css).
+
 # apple-website-watchos
 You can use HTML, JavaScript, and CSS to complete this project. Plain CSS is recommended because that is what the lessons have covered so far and you should get some practice with plain CSS.
 
