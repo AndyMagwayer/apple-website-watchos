@@ -81,4 +81,6 @@ The website is deployed using GitHub Pages, which allows for easy hosting and sh
 
 This portfolio website serves as a showcase of my skills, projects, and experiences in the field of software development. It is designed to provide an engaging and informative experience for visitors, allowing them to learn more about me and my work. The website is easily accessible through GitHub Pages and can be further customized and expanded as my portfolio grows.
 
- 
+## Troubleshoot missing images
+
+The watch photos and logo in [index.html](index.html) are hosted remotely, while [main.css](main.css) is local. If the page still has styled text but an empty photo slot, check the image requests in the browser’s Network panel before changing CSS. The fixture prices and outbound product links are not a current product catalog.
