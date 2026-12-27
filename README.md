@@ -82,3 +82,8 @@ The website is deployed using GitHub Pages, which allows for easy hosting and sh
 This portfolio website serves as a showcase of my skills, projects, and experiences in the field of software development. It is designed to provide an engaging and informative experience for visitors, allowing them to learn more about me and my work. The website is easily accessible through GitHub Pages and can be further customized and expanded as my portfolio grows.
 
  
+
+
+## Inspect the third product's note alignment separately
+
+In [index.html](index.html), the third product's note uses `class="hermes-note"`, while [main.css](main.css) targets `#hermes-note` as an ID. Its text-alignment and line-height rules therefore do not match that wrapper, unlike the class selectors for the other two product notes. Inspect computed styles on the third note before changing shared button transforms; match the selector to the existing class when adapting the layout.
