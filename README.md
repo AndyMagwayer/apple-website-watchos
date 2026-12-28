@@ -82,3 +82,7 @@ The website is deployed using GitHub Pages, which allows for easy hosting and sh
 This portfolio website serves as a showcase of my skills, projects, and experiences in the field of software development. It is designed to provide an engaging and informative experience for visitors, allowing them to learn more about me and my work. The website is easily accessible through GitHub Pages and can be further customized and expanded as my portfolio grows.
 
  
+
+## Keep product navigation to a single interactive control
+
+Each product card in [index.html](index.html) puts a link inside a button for its Know More action. Nesting interactive controls creates ambiguous focus and activation behavior. If adapting the product layout, use one anchor styled as a button for each outbound destination, and verify a single predictable Tab stop and keyboard activation. Do not treat prototype destinations as a current catalog.
