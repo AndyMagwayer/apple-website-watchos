@@ -81,4 +81,6 @@ The website is deployed using GitHub Pages, which allows for easy hosting and sh
 
 This portfolio website serves as a showcase of my skills, projects, and experiences in the field of software development. It is designed to provide an engaging and informative experience for visitors, allowing them to learn more about me and my work. The website is easily accessible through GitHub Pages and can be further customized and expanded as my portfolio grows.
 
- 
+## Align visual and reading order in the processor section
+
+In [index.html](index.html), the processor section lists its spacer, text and image in that DOM order; [main.css](main.css) assigns flex orders of 3, 2 and 1 respectively. On desktop the image visually precedes the text, but keyboard and assistive reading order still derives from the source. Check the section with CSS disabled and at the mobile breakpoint; preserve a meaningful source order rather than relying on flex ordering for semantics.
