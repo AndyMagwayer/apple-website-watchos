@@ -82,3 +82,8 @@ The website is deployed using GitHub Pages, which allows for easy hosting and sh
 This portfolio website serves as a showcase of my skills, projects, and experiences in the field of software development. It is designed to provide an engaging and informative experience for visitors, allowing them to learn more about me and my work. The website is easily accessible through GitHub Pages and can be further customized and expanded as my portfolio grows.
 
  
+
+
+## Use unique identifiers on footer links
+
+Two anchors in the footer of [index.html](index.html) share `id="footlink"`; [main.css](main.css) styles them with `#footlink:hover`. CSS can match both, but document ID lookup identifies only one element and IDs should be unique. Use a shared class for the visual rule if both links should behave alike, reserving each ID for a unique target.
