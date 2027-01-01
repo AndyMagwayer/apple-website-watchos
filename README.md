@@ -81,4 +81,6 @@ The website is deployed using GitHub Pages, which allows for easy hosting and sh
 
 This portfolio website serves as a showcase of my skills, projects, and experiences in the field of software development. It is designed to provide an engaging and informative experience for visitors, allowing them to learn more about me and my work. The website is easily accessible through GitHub Pages and can be further customized and expanded as my portfolio grows.
 
- 
+## Respect reduced motion for section jumps
+
+The global `*` rule in [main.css](main.css) sets `scroll-behavior: smooth`, including the document root used by the section links in [index.html](index.html). There is no reduced-motion override in the stylesheet. When adapting the demo, keep its fragment destinations but use automatic scrolling for visitors who prefer reduced motion. Test the same section jump with the preference enabled and disabled.
