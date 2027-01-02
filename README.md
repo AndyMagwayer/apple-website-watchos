@@ -81,4 +81,6 @@ The website is deployed using GitHub Pages, which allows for easy hosting and sh
 
 This portfolio website serves as a showcase of my skills, projects, and experiences in the field of software development. It is designed to provide an engaging and informative experience for visitors, allowing them to learn more about me and my work. The website is easily accessible through GitHub Pages and can be further customized and expanded as my portfolio grows.
 
- 
+## Distinguish device-width queries from viewport-width queries
+
+[main.css](main.css) switches to its mobile layout at device widths 360–600px and tablet layout at 768–1024px, leaving the 601–767px interval without either override. Resizing a desktop window may also leave device-width unchanged. When adapting this prototype, evaluate viewport-based breakpoints around 600, 601, 767 and 768 CSS pixels and check that feature sections and the product grid switch deliberately.
